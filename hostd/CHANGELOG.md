@@ -1,5 +1,11 @@
 # hostd
 
+## 0.48.0
+
+### Minor Changes
+
+- ac27f6b: The daemon version has been updated to v2.13.1.
+
 ## 0.47.0
 
 ### Minor Changes

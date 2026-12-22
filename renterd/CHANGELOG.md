@@ -1,5 +1,11 @@
 # renterd
 
+## 0.41.0
+
+### Minor Changes
+
+- b258cf6: The daemon version has been updated to v2.9.7.
+
 ## 0.40.0
 
 ### Minor Changes

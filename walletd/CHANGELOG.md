@@ -1,5 +1,11 @@
 # walletd
 
+## 0.30.0
+
+### Minor Changes
+
+- a5bf01a: The daemon version has been updated to v2.16.4.
+
 ## 0.29.0
 
 ### Minor Changes
